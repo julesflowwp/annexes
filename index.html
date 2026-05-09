@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les valeurs de la République</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #222;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #002654, #ffffff, #ed2939);
+      color: black;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 700px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      background: black;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #333;
+    }
+
+    .page {
+      background: white;
+      color: black;
+    }
+
+    .top-button {
+      position: absolute;
+      top: 30px;
+      left: 30px;
+    }
+
+    .sources {
+      text-align: left;
+      max-width: 800px;
+      width: 100%;
+    }
+
+    .sources a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+
+    .sources a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page d'accueil -->
+  <section class="hero" id="accueil">
+    <h1>Les valeurs de la République</h1>
+
+    <p>
+      En quoi les valeurs de la République sont-elles respectées au quotidien
+      et comment sont-elles perçues au fil des années.
+    </p>
+
+    <div class="buttons">
+      <a href="#" class="btn" onclick="showPage('citographie')">Sitographie</a>
+      <a href="#" class="btn" onclick="showPage('images')">Source image</a>
+    </div>
+  </section>
+
+  <!-- Page Sitographie -->
+  <section class="page" id="citographie" style="display: none; position: relative;">
+
+    <div class="top-button">
+      <a href="#" class="btn" onclick="showPage('accueil')">Retour à l'accueil</a>
+    </div>
+
+    <h1>Sitographie</h1>
+
+    <div class="sources">
+
+      <p><strong>PARTIE I :</strong></p>
+
+      <p>
+        Conseil Constitutionnel. [En ligne]. 19 mai 2021. Peut-on modifier la constitution ?
+        <br>
+        <a href="https://www.conseil-constitutionnel.fr" target="_blank">
+          www.conseil-constitutionnel.fr
+        </a>
+      </p>
+
+      <p>
+        Le Monde. [En ligne]. 12 décembre 2024.
+        L’homme au maillot « anti-juif » dans le métro condamné à 6 mois de prison avec sursis.
+        <br>
+        <a href="https://www.lemonde.fr" target="_blank">
+          www.lemonde.fr
+        </a>
+      </p>
+
+      <p>
+        Gorce, Bernard. [En ligne]. 5 février 2015.
+        Quelle est le sens de cette valeur républicaine qu’est la fraternité ?
+        <br>
+        <a href="https://www.la-croix.com" target="_blank">
+          www.la-croix.com
+        </a>
+      </p>
+
+      <p>
+        Renoux, Aymeric. [En ligne]. 19 mars 2020.
+        Coronavirus : à leurs fenêtres de plus en plus de Français applaudissent les soignants.
+        <br>
+        <a href="https://www.leparisien.fr" target="_blank">
+          www.leparisien.fr
+        </a>
+      </p>
+
+      <br>
+
+      <p><strong>PARTIE II :</strong></p>
+
+      <p>
+        Ipsos - CESI École d'Ingénieurs.
+        Les Français et les Valeurs de la République.
+        <br>
+        <a href="https://www.lelaboratoiredelarepublique.fr/publications/le-barometre-de-la-republique-edition-2025/" target="_blank">
+          Accéder à la source
+        </a>
+      </p>
+
+      <p>
+        Préfète du Rhône.
+        Étude socio-démographique comparative relative aux valeurs de la République et au vivre ensemble.
+        <br>
+        <a href="https://laicite.labo-cites.org/wp-content/uploads/2024/04/rapport-denquete-valeurs-republique-18042024.pdf" target="_blank">
+          Accéder à la source
+        </a>
+      </p>
+
+      <br>
+
+      <p><strong>PARTIE III :</strong></p>
+
+      <p>
+        Policiers qui font respecter et appliquer les valeurs de la République.
+        Source : Ministère de l'Intérieur.
+        <br>
+        <a href="https://www.police-nationale.interieur.gouv.fr" target="_blank">
+          www.police-nationale.interieur.gouv.fr
+        </a>
+      </p>
+
+      <p>
+        Vie publique. [En ligne]. 13 février 2026.
+        Qu’est-ce que la liberté d’expression ?
+        <br>
+        <a href="https://www.vie-publique.fr" target="_blank">
+          www.vie-publique.fr
+        </a>
+      </p>
+
+      <p>
+        Kraus, François ; Tchounikine, Mathilde. [En ligne]. 7 janvier 2025.
+        Le rapport des Français à la liberté d’expression, à la satire et aux dessins de presse.
+        <br>
+        <a href="https://www.ifop.com" target="_blank">
+          www.ifop.com
+        </a>
+      </p>
+
+      <p>
+        Les Restos du Cœur. [En ligne]. Présentation.
+        <br>
+        <a href="https://www.restosducoeur.org" target="_blank">
+          www.restosducoeur.org
+        </a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- Page Source Image -->
+  <section class="page" id="images" style="display: none; position: relative;">
+
+    <div class="top-button">
+      <a href="#" class="btn" onclick="showPage('accueil')">Retour à l'accueil</a>
+    </div>
+
+    <h1>Source image</h1>
+
+    <div class="sources">
+      <p>
+        Source image 1 :
+        <a href="https://unsplash.com" target="_blank">
+          https://unsplash.com
+        </a>
+      </p>
+
+      <p>
+        Source image 2 :
+        <a href="https://pixabay.com" target="_blank">
+          https://pixabay.com
+        </a>
+      </p>
+
+      <p>
+        Source image 3 :
+        <a href="https://pexels.com" target="_blank">
+          https://pexels.com
+        </a>
+      </p>
+
+      <p>
+        Source image 4 :
+        <a href="https://commons.wikimedia.org" target="_blank">
+          https://commons.wikimedia.org
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <script>
+    function showPage(pageId) {
+      document.getElementById('accueil').style.display = 'none';
+      document.getElementById('citographie').style.display = 'none';
+      document.getElementById('images').style.display = 'none';
+
+      document.getElementById(pageId).style.display = 'flex';
+    }
+  </script>
+
+</body>
+</html>
